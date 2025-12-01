@@ -1,0 +1,1 @@
+from .KavehOCR import KavehOCR
